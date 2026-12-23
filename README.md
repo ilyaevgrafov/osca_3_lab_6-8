@@ -59,11 +59,3 @@ strace -ff -o process-trace.log \
   -e trace=clone,clone3,execve,wait4,kill,exit,exit_group \
   ./build/controller
 ```
-
-## Сборка отчета (LaTeX)
-
-Из корня репозитория:
-
-```bash
-make pdf
-```
